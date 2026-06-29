@@ -5,6 +5,18 @@ class HomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Text('This is Home page');
+    final CounterProvider = Provider.of<CounterProvider>(context);
+    return Scaffold (
+      appBar: AppBar(
+        title: const Text('Counter Page'),
+        action : [
+          IconButton(
+            onPressed: () {
+              Navigator.pushNamed(context, '/settings');           
+            },
+            icon: const Icon(Icons.settings))
+        ],
+      ),
+    );
   }
 }
