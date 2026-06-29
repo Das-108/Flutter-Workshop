@@ -9,4 +9,17 @@ class CounterProvider extends ChangeNotifier{
     _counter++;
     notifyListeners();
   }
+
+  void reset () {
+    _counter = 0;
+    notifyListeners();    
+  }
+
+  void decrement() {
+    if(_counter > 0) {
+      _counter--;
+    }
+    notifyListeners();
+  }
+
 }
